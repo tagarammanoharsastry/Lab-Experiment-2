@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Green Valley Hospital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Green Valley Hospital</h1>
+    <nav><a href="#services">Services</a> <a href="#doctors">Doctors</a> <a href="#appointment">Appointment</a></nav>
+  </header>
+
+  <main>
+    <section id="services">
+      <h2>Hospital Services</h2>
+      <p>Emergency Care, Pediatrics, and General Checkups.</p>
+    </section>
+
+    <section id="doctors">
+      <h2>Doctor Information</h2>
+      <article><strong>Dr. Kiran Kumar</strong> — General Physician (10:00 AM – 3:00 PM)</article>
+    </section>
+
+    <section id="appointment">
+      <h2>Patient Appointment Form</h2>
+      <form>
+        <input type="text" placeholder="Patient Name" required>
+        <input type="tel" placeholder="Phone Number (10 digits)" pattern="[0-9]{10}" required>
+        <select required>
+          <option value="">Select Department</option>
+          <option>General Medicine</option>
+          <option>Pediatrics</option>
+        </select>
+        <input type="date" required>
+        <button type="submit">Book Now</button>
+      </form>
+    </section>
+  </main>
+
+  <footer><small>&copy; 2026 Green Valley Hospital</small></footer>
+</body>
+</html>
